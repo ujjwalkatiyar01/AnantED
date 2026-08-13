@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import { getLocale, getMessages } from 'next-intl/server';
+import { Analytics } from '@vercel/analytics/next';
 import { Providers } from '@/app/providers';
 import '@/styles/globals.css';
 
@@ -29,6 +30,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Providers locale={locale} messages={messages}>
           {children}
         </Providers>
+        <Analytics />
       </body>
     </html>
   );

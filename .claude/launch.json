@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "anant-ed-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "anant-ed/frontend", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}

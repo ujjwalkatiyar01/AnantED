@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "ਇੱਕ lecture. ਹਰ ਭਾਸ਼ਾ. ਹਰ line traceable."
+  },
+  "nav": {
+    "lectures": "Lectures",
+    "dashboard": "Dashboard",
+    "upload": "Upload",
+    "classSheet": "Class",
+    "profile": "Profile",
+    "signOut": "Sign out",
+    "theme": "Theme"
+  },
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "working": "Sign in ਹੋ ਰਿਹਾ ਹੈ…",
+    "failed": "Email ਅਤੇ password ਨਹੀਂ ਮਿਲਦੇ.",
+    "subtitle": "ਆਪਣੇ school account ਵਿੱਚ sign in ਕਰੋ.",
+    "noAccount": "Accounts school ਬਣਾਉਂਦਾ ਹੈ. Public sign-up ਨਹੀਂ ਹੈ.",
+    "orSignIn": "ਜਾਂ sign in ਕਰੋ",
+    "demoTeacher": "Demo teacher",
+    "demoStudent": "Demo student"
+  },
+  "lectures": {
+    "title": "ਤੁਹਾਡੇ lectures",
+    "empty": "ਹਾਲੇ lectures ਨਹੀਂ",
+    "emptyBody": "ਜਦੋਂ ਤੁਹਾਡਾ teacher lecture upload ਕਰੇਗਾ, ਇਹ ਇੱਥੇ ਆਵੇਗਾ — ਆਮ ਤੌਰ ਤੇ ਦੋ ਮਿੰਟ ਵਿੱਚ.",
+    "moments": "{count} moments",
+    "open": "ਖੋਲ੍ਹੋ",
+    "emptyTeacher": "ਹਾਲੇ lectures ਨਹੀਂ",
+    "emptyBodyTeacher": "Recording upload ਕਰੋ ਅਤੇ agents ਅੱਗੇ ਦਾ ਸਭ ਕੁਝ ਸੰਭਾਲਣਗੇ. ਬਾਅਦ ਵਿੱਚ review ਨਹੀਂ."
+  },
+  "status": {
+    "UPLOADED": "Uploaded",
+    "PROCESSING": "Processing",
+    "READY": "Ready",
+    "PARTIAL": "Partly ready",
+    "FAILED": "Failed",
+    "liveAlready": "Students ਕੋਲ ਇਹ ਪਹਿਲਾਂ ਹੀ ਹੈ",
+    "retry": "Failed stage ਮੁੜ ਚਲਾਓ",
+    "retrying": "Resume ਹੋ ਰਿਹਾ ਹੈ…"
+  },
+  "tabs": {
+    "notes": "Notes",
+    "timeline": "Timeline",
+    "board": "Board",
+    "glossary": "Words",
+    "ask": "Ask"
+  },
+  "notes": {
+    "overview": "Overview",
+    "keyPoints": "Key points",
+    "glossary": "ਅਰਥ ਬਦਲੇ ਹੋਏ words",
+    "recap": "Recap",
+    "simple": "Simple",
+    "detailed": "Detailed",
+    "notReady": "ਇਸ ਭਾਸ਼ਾ ਲਈ notes ਹਾਲੇ ਲਿਖੇ ਜਾ ਰਹੇ ਹਨ."
+  },
+  "glossary": {
+    "keptInEnglish": "English ਵਿੱਚ ਰੱਖਿਆ",
+    "rejected": "Rejected",
+    "unresolved": "Source language ਵਿੱਚ ਛੱਡਿਆ — board ਨੇ ਅਰਥ ਤੈਅ ਨਹੀਂ ਕੀਤਾ.",
+    "whyTitle": "ਇਹ ਅਰਥ ਕਿਉਂ"
+  },
+  "formula": {
+    "verified": "Verified",
+    "withheld": "Needs review",
+    "withheldBody": "Translation ਤੋਂ ਬਾਅਦ ਇਹ intact ਨਹੀਂ ਰਿਹਾ, ਇਸ ਲਈ original ਦਿਖਾਇਆ ਗਿਆ ਹੈ."
+  },
+  "board": {
+    "degraded": "Degraded",
+    "degradedBody": "Vision model ਉਪਲਬਧ ਨਹੀਂ ਸੀ, ਇਸ ਲਈ ਇਹ OCR ਤੋਂ ਬਣੀ summary ਹੈ.",
+    "noBoard": "ਇਸ lecture ਵਿੱਚ readable board ਨਹੀਂ ਹੈ."
+  },
+  "ask": {
+    "placeholder": "ਇਸ lecture ਵਿੱਚੋਂ ਕੁਝ ਵੀ ਪੁੱਛੋ…",
+    "send": "Ask",
+    "thinking": "Lecture ਵਿੱਚ ਲੱਭ ਰਿਹਾ ਹੈ…",
+    "notCovered": "ਇਸ lecture ਵਿੱਚ ਨਹੀਂ",
+    "covers": "ਇਹ lecture cover ਕਰਦਾ ਹੈ",
+    "evidence": "Evidence",
+    "rateLimited": "ਥੋੜ੍ਹਾ ਹੌਲੀ — ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ.",
+    "chips": {
+      "notes": "ਇਸ ਨੂੰ summarize ਕਰੋ",
+      "formula": "Formulas ਦਿਖਾਓ",
+      "visual": "Diagram ਸਮਝਾਓ",
+      "glossary": "Word meanings"
+    }
+  },
+  "upload": {
+    "title": "Lecture upload ਕਰੋ",
+    "subtitle": "File upload ਕਰੋ. ਉਸ ਤੋਂ ਬਾਅਦ ਸਭ ਕੁਝ automatic ਹੈ — review ਜਾਂ approve ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ.",
+    "lectureTitle": "Lecture title",
+    "classCode": "Class",
+    "sourceLanguage": "Spoken language",
+    "targetLanguages": "Translate into",
+    "door": "ਤੁਸੀਂ ਕੀ upload ਕਰ ਰਹੇ ਹੋ?",
+    "doorVideo": "Lecture video",
+    "doorVideoHint": "ਸਭ ਕੁਝ: speech, board, diagrams, formulas",
+    "doorTranscript": "Transcript only",
+    "doorTranscriptHint": "Video stages skip ਕਰਦਾ ਹੈ",
+    "doorBoth": "Transcript + board photos",
+    "doorBothHint": "Video ਦੀ ਲੋੜ ਨਹੀਂ",
+    "chooseFile": "File ਚੁਣੋ",
+    "submit": "Upload and start",
+    "working": "Uploading…"
+  },
+  "classSheet": {
+    "title": "ਤੁਹਾਡੀ class",
+    "student": "Student",
+    "marks": "Marks",
+    "thinking": "Thinking",
+    "communication": "Communication",
+    "persona": "Teaching profile",
+    "language": "Language",
+    "note": "Teaching profiles ਸਿਰਫ਼ teacher ਨੂੰ ਦਿਖਦੇ ਹਨ. ਇਹ notes ਕਿਵੇਂ ਲਿਖੇ ਜਾਣਗੇ, ਉਹ shape ਕਰਦੇ ਹਨ ਅਤੇ student ਨੂੰ ਕਦੇ ਨਹੀਂ ਦਿਖਾਏ ਜਾਂਦੇ."
+  },
+  "profile": {
+    "title": "ਤੁਹਾਡੀ profile",
+    "marks": "Recent marks",
+    "thinking": "Thinking style",
+    "communication": "Communication",
+    "notAssessed": "ਹਾਲੇ assessed ਨਹੀਂ",
+    "takeTest": "Short test ਲਓ",
+    "testDone": "Saved. ਹੁਣ notes adapt ਹੋਣਗੇ."
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "ਕੁਝ ਗਲਤ ਹੋਇਆ.",
+    "retry": "ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    "back": "Back",
+    "language": "Language"
+  }
+}

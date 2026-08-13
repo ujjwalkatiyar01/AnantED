@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "Un cours. Toutes les langues. Chaque ligne traçable."
+  },
+  "nav": {
+    "lectures": "Cours",
+    "dashboard": "Tableau de bord",
+    "upload": "Téléverser",
+    "classSheet": "Classe",
+    "profile": "Profil",
+    "signOut": "Se déconnecter",
+    "theme": "Thème"
+  },
+  "login": {
+    "title": "Se connecter",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Connexion",
+    "working": "Connexion…",
+    "failed": "L'e-mail et le mot de passe ne correspondent pas.",
+    "subtitle": "Connectez-vous avec le compte de votre établissement.",
+    "noAccount": "Les comptes sont créés par votre établissement. Pas d'inscription publique.",
+    "orSignIn": "ou connectez-vous par e-mail",
+    "demoTeacher": "Enseignant démo",
+    "demoStudent": "Élève démo"
+  },
+  "lectures": {
+    "title": "Vos cours",
+    "empty": "Aucun cours pour l'instant",
+    "emptyBody": "Dès que votre enseignant téléverse un cours, il apparaît ici — en général en deux minutes.",
+    "moments": "{count} moments",
+    "open": "Ouvrir",
+    "emptyTeacher": "Aucun cours pour l'instant",
+    "emptyBodyTeacher": "Téléversez un enregistrement, les agents s'occupent du reste. Rien à relire ensuite."
+  },
+  "status": {
+    "UPLOADED": "Téléversé",
+    "PROCESSING": "Traitement",
+    "READY": "Prêt",
+    "PARTIAL": "Partiellement prêt",
+    "FAILED": "Échec",
+    "liveAlready": "Les élèves l'ont déjà",
+    "retry": "Relancer l'étape en échec",
+    "retrying": "Reprise…"
+  },
+  "tabs": {
+    "notes": "Notes",
+    "timeline": "Chronologie",
+    "board": "Tableau",
+    "glossary": "Termes",
+    "ask": "Demander"
+  },
+  "notes": {
+    "overview": "Aperçu",
+    "keyPoints": "Points clés",
+    "glossary": "Mots dont le sens a changé",
+    "recap": "Récapitulatif",
+    "simple": "Simple",
+    "detailed": "Détaillé",
+    "notReady": "Les notes dans cette langue sont encore en cours de rédaction."
+  },
+  "glossary": {
+    "keptInEnglish": "conservé en anglais",
+    "rejected": "Écarté",
+    "unresolved": "Laissé dans la langue source — le tableau n'a pas tranché.",
+    "whyTitle": "Pourquoi ce sens"
+  },
+  "formula": {
+    "verified": "Vérifiée",
+    "withheld": "À revoir",
+    "withheldBody": "Elle n'est pas restée intacte après traduction : l'original est affiché."
+  },
+  "board": {
+    "degraded": "Dégradé",
+    "degradedBody": "Le modèle de vision était indisponible ; ce résumé vient de l'OCR.",
+    "noBoard": "Ce cours n'a pas de tableau lisible."
+  },
+  "ask": {
+    "placeholder": "Posez n'importe quelle question sur ce cours…",
+    "send": "Demander",
+    "thinking": "Recherche dans le cours…",
+    "notCovered": "Absent de ce cours",
+    "covers": "Ce cours traite de",
+    "evidence": "Preuve",
+    "rateLimited": "Patientez un instant — réessayez sous peu.",
+    "chips": {
+      "notes": "Résume ceci",
+      "formula": "Montre les formules",
+      "visual": "Explique le schéma",
+      "glossary": "Sens des termes"
+    }
+  },
+  "upload": {
+    "title": "Téléverser un cours",
+    "subtitle": "Téléversez le fichier. Tout le reste est automatique — rien à relire ni à approuver.",
+    "lectureTitle": "Titre du cours",
+    "classCode": "Classe",
+    "sourceLanguage": "Langue parlée",
+    "targetLanguages": "Traduire vers",
+    "door": "Que téléversez-vous ?",
+    "doorVideo": "Vidéo du cours",
+    "doorVideoHint": "Tout : voix, tableau, schémas, formules",
+    "doorTranscript": "Transcription seule",
+    "doorTranscriptHint": "Ignore les étapes vidéo",
+    "doorBoth": "Transcription + photos du tableau",
+    "doorBothHint": "Pas besoin de vidéo",
+    "chooseFile": "Choisir un fichier",
+    "submit": "Téléverser et lancer",
+    "working": "Téléversement…"
+  },
+  "classSheet": {
+    "title": "Votre classe",
+    "student": "Élève",
+    "marks": "Notes",
+    "thinking": "Raisonnement",
+    "communication": "Communication",
+    "persona": "Profil pédagogique",
+    "language": "Langue",
+    "note": "Le profil pédagogique n'est visible que par vous. Il détermine la rédaction des notes et n'est jamais montré à l'élève."
+  },
+  "profile": {
+    "title": "Votre profil",
+    "marks": "Notes récentes",
+    "thinking": "Façon de raisonner",
+    "communication": "Communication",
+    "notAssessed": "Pas encore évalué",
+    "takeTest": "Faire le court test",
+    "testDone": "Enregistré. Vos notes s'adapteront désormais."
+  },
+  "common": {
+    "loading": "Chargement…",
+    "error": "Une erreur est survenue.",
+    "retry": "Réessayer",
+    "back": "Retour",
+    "language": "Langue"
+  }
+}

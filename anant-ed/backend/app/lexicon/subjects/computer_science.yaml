@@ -1,0 +1,139 @@
+# Curated ambiguous terms for computer-science lectures.
+# The deterministic sense path: if the board evidence matches any
+# board_evidence keyword, the computing sense wins without a model call.
+# The demo terms live here on purpose (risk R18): Beat 1 must never depend
+# on a model being right.
+
+terms:
+  root:
+    computing_sense: "the topmost node of a tree"
+    keep_source_term: true
+    board_evidence: [tree, node, bst, binary, parent, child, leaf, traversal]
+    rejected:
+      hi: ["जड़ (plant root)", "वर्गमूल (square root)", "मूल (origin)"]
+      bn: ["শিকড় (plant root)", "বর্গমূল (square root)"]
+      ar: ["جذر النبات (plant root)", "الجذر التربيعي (square root)"]
+      mr: ["मूळ (plant root)", "वर्गमूळ (square root)"]
+      gu: ["મૂળ (plant root)", "વર્ગમૂળ (square root)"]
+      te: ["వేరు (plant root)", "వర్గమూలం (square root)"]
+      ta: ["வேர் (plant root)", "வர்க்கமூலம் (square root)"]
+      pa: ["ਜੜ੍ਹ (plant root)", "ਵਰਗਮੂਲ (square root)"]
+      zh: ["植物的根 (plant root)", "平方根 (square root)"]
+      ja: ["植物の根 (plant root)", "平方根 (square root)"]
+      ko: ["식물의 뿌리 (plant root)", "제곱근 (square root)"]
+      es: ["raíz de planta (plant root)", "raíz cuadrada (square root)"]
+      fr: ["racine de plante (plant root)", "racine carrée (square root)"]
+
+  tree:
+    computing_sense: "a hierarchical data structure of linked nodes"
+    keep_source_term: true
+    board_evidence: [node, root, leaf, binary, bst, edge, parent, child]
+    rejected:
+      hi: ["पेड़ (a plant)"]
+      bn: ["গাছ (a plant)"]
+      ar: ["شجرة (a plant)"]
+      mr: ["झाड (a plant)"]
+      gu: ["ઝાડ (a plant)"]
+      te: ["చెట్టు (a plant)"]
+      ta: ["மரம் (a plant)"]
+      pa: ["ਰੁੱਖ (a plant)"]
+      zh: ["树木 (a plant)"]
+      ja: ["樹木 (a plant)"]
+      ko: ["나무 (a plant)"]
+      es: ["árbol (a plant)"]
+      fr: ["arbre (a plant)"]
+
+  key:
+    computing_sense: "the value used to look up or order records"
+    keep_source_term: true
+    board_evidence: [hash, index, search, insert, node, compare, sort]
+    rejected:
+      hi: ["चाबी (a door key)"]
+      bn: ["চাবি (a door key)"]
+      ar: ["مفتاح الباب (a door key)"]
+      mr: ["किल्ली (a door key)"]
+      gu: ["ચાવી (a door key)"]
+      te: ["తాళంచెవి (a door key)"]
+      ta: ["சாவி (a door key)"]
+      pa: ["ਚਾਬੀ (a door key)"]
+      zh: ["钥匙 (a door key)"]
+      ja: ["鍵 (a door key)"]
+      ko: ["열쇠 (a door key)"]
+      es: ["llave (a door key)"]
+      fr: ["clé (a door key)"]
+
+  table:
+    computing_sense: "a data structure of rows addressed by key"
+    keep_source_term: true
+    board_evidence: [hash, row, column, index, lookup, bucket]
+    rejected:
+      hi: ["मेज़ (furniture)"]
+      bn: ["টেবিল (furniture)"]
+      ar: ["طاولة (furniture)"]
+      mr: ["मेज (furniture)"]
+      gu: ["મેજ (furniture)"]
+      te: ["బల్ల (furniture)"]
+      ta: ["மேசை (furniture)"]
+      pa: ["ਮੇਜ਼ (furniture)"]
+      zh: ["桌子 (furniture)"]
+      ja: ["机 (furniture)"]
+      ko: ["탁자 (furniture)"]
+      es: ["mesa (furniture)"]
+      fr: ["table meuble (furniture)"]
+
+  stack:
+    computing_sense: "a last-in-first-out data structure"
+    keep_source_term: true
+    board_evidence: [push, pop, lifo, top, recursion, frame]
+    rejected:
+      hi: ["ढेर (a pile)"]
+      bn: ["স্তূপ (a pile)"]
+      ar: ["كومة (a pile)"]
+      mr: ["रास (a pile)"]
+      gu: ["ઢગલો (a pile)"]
+      te: ["గుట్ట (a pile)"]
+      ta: ["குவியல் (a pile)"]
+      pa: ["ਢੇਰ (a pile)"]
+      zh: ["一堆 (a pile)"]
+      ja: ["積み重ね (a pile)"]
+      ko: ["더미 (a pile)"]
+      es: ["pila montón (a pile)"]
+      fr: ["pile tas (a pile)"]
+
+  memory:
+    computing_sense: "computer storage for programs and data"
+    keep_source_term: true
+    board_evidence: [ram, address, pointer, allocate, byte, cache]
+    rejected:
+      hi: ["याददाश्त (human memory)"]
+      bn: ["স্মৃতি (human memory)"]
+      ar: ["الذاكرة البشرية (human memory)"]
+      mr: ["स्मरणशक्ती (human memory)"]
+      gu: ["યાદશક્તિ (human memory)"]
+      te: ["జ్ఞాపకశక్తి (human memory)"]
+      ta: ["நினைவாற்றல் (human memory)"]
+      pa: ["ਯਾਦਦਾਸ਼ਤ (human memory)"]
+      zh: ["记忆力 (human memory)"]
+      ja: ["記憶力 (human memory)"]
+      ko: ["기억력 (human memory)"]
+      es: ["memoria humana (human memory)"]
+      fr: ["mémoire humaine (human memory)"]
+
+  graph:
+    computing_sense: "a structure of vertices connected by edges"
+    keep_source_term: true
+    board_evidence: [vertex, edge, node, bfs, dfs, adjacency, directed]
+    rejected:
+      hi: ["ग्राफ़ चार्ट (a plotted chart)"]
+      bn: ["লেখচিত্র (a plotted chart)"]
+      ar: ["رسم بياني (a plotted chart)"]
+      mr: ["आलेख (a plotted chart)"]
+      gu: ["આલેખ (a plotted chart)"]
+      te: ["గ్రాఫ్ చిత్రం (a plotted chart)"]
+      ta: ["வரைபடம் (a plotted chart)"]
+      pa: ["ਗ੍ਰਾਫ਼ ਚਾਰਟ (a plotted chart)"]
+      zh: ["图表 (a plotted chart)"]
+      ja: ["グラフ図 (a plotted chart)"]
+      ko: ["도표 (a plotted chart)"]
+      es: ["gráfica (a plotted chart)"]
+      fr: ["graphique (a plotted chart)"]

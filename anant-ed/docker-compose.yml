@@ -1,0 +1,21 @@
+# Postgres 16 with pgvector baked in — risk R2's mitigation.
+# Start:  docker compose up -d db
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: anant_ed
+      POSTGRES_PASSWORD: anant_ed        # local dev only; production uses env secrets
+      POSTGRES_DB: anant_ed
+    ports:
+      - "5432:5432"
+    volumes:
+      - anant_ed_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U anant_ed"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  anant_ed_pgdata:

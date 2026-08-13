@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "एक lecture. हर भाषा. हर पंक्ति का स्रोत।"
+  },
+  "nav": {
+    "lectures": "Lectures",
+    "dashboard": "डैशबोर्ड",
+    "upload": "अपलोड",
+    "classSheet": "कक्षा",
+    "profile": "प्रोफ़ाइल",
+    "signOut": "साइन आउट",
+    "theme": "थीम"
+  },
+  "login": {
+    "title": "साइन इन करें",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "submit": "साइन इन",
+    "working": "साइन इन हो रहा है…",
+    "failed": "ईमेल और पासवर्ड मेल नहीं खाते।",
+    "subtitle": "अपने स्कूल खाते में साइन इन करें।",
+    "noAccount": "खाते आपका स्कूल बनाता है। सार्वजनिक साइन-अप नहीं है।",
+    "orSignIn": "या साइन इन करें",
+    "demoTeacher": "डेमो शिक्षक",
+    "demoStudent": "डेमो छात्र"
+  },
+  "lectures": {
+    "title": "आपके lectures",
+    "empty": "अभी कोई lecture नहीं",
+    "emptyBody": "जब आपके शिक्षक lecture अपलोड करेंगे, वह यहाँ दिखेगा — आमतौर पर दो मिनट में।",
+    "moments": "{count} moments",
+    "open": "खोलें",
+    "emptyTeacher": "अभी कोई lecture नहीं",
+    "emptyBodyTeacher": "रिकॉर्डिंग अपलोड करें, आगे का काम agents करेंगे। बाद में समीक्षा की ज़रूरत नहीं।"
+  },
+  "status": {
+    "UPLOADED": "अपलोड हो गया",
+    "PROCESSING": "प्रोसेस हो रहा है",
+    "READY": "तैयार",
+    "PARTIAL": "आंशिक रूप से तैयार",
+    "FAILED": "विफल",
+    "liveAlready": "छात्रों के पास पहले से है",
+    "retry": "विफल चरण दोबारा चलाएँ",
+    "retrying": "दोबारा शुरू हो रहा है…"
+  },
+  "tabs": {
+    "notes": "नोट्स",
+    "timeline": "समय-रेखा",
+    "board": "बोर्ड",
+    "glossary": "शब्द",
+    "ask": "पूछें"
+  },
+  "notes": {
+    "overview": "संक्षेप",
+    "keyPoints": "मुख्य बिंदु",
+    "glossary": "जिन शब्दों का अर्थ बदला",
+    "recap": "दोहराव",
+    "simple": "सरल",
+    "detailed": "विस्तृत",
+    "notReady": "इस भाषा के नोट्स अभी लिखे जा रहे हैं।"
+  },
+  "glossary": {
+    "keptInEnglish": "English में रखा गया",
+    "rejected": "अस्वीकृत",
+    "unresolved": "स्रोत भाषा में छोड़ा गया — बोर्ड से तय नहीं हुआ।",
+    "whyTitle": "यह अर्थ क्यों"
+  },
+  "formula": {
+    "verified": "सत्यापित",
+    "withheld": "समीक्षा आवश्यक",
+    "withheldBody": "यह अनुवाद में अक्षुण्ण नहीं रहा, इसलिए मूल दिखाया गया है।"
+  },
+  "board": {
+    "degraded": "सीमित",
+    "degradedBody": "vision model उपलब्ध नहीं था, इसलिए यह OCR आधारित सारांश है।",
+    "noBoard": "इस lecture में पढ़ने योग्य बोर्ड नहीं है।"
+  },
+  "ask": {
+    "placeholder": "इस lecture से कुछ भी पूछें…",
+    "send": "पूछें",
+    "thinking": "lecture में खोजा जा रहा है…",
+    "notCovered": "इस lecture में नहीं है",
+    "covers": "यह lecture इन्हें कवर करता है",
+    "evidence": "प्रमाण",
+    "rateLimited": "थोड़ा रुकें — कुछ देर बाद फिर पूछें।",
+    "chips": {
+      "notes": "संक्षेप दें",
+      "formula": "सूत्र दिखाएँ",
+      "visual": "आरेख समझाएँ",
+      "glossary": "शब्दों के अर्थ"
+    }
+  },
+  "upload": {
+    "title": "lecture अपलोड करें",
+    "subtitle": "फ़ाइल अपलोड करें। उसके बाद सब कुछ स्वतः होता है — समीक्षा या स्वीकृति की ज़रूरत नहीं।",
+    "lectureTitle": "lecture का शीर्षक",
+    "classCode": "कक्षा",
+    "sourceLanguage": "बोली गई भाषा",
+    "targetLanguages": "इनमें अनुवाद करें",
+    "door": "आप क्या अपलोड कर रहे हैं?",
+    "doorVideo": "lecture वीडियो",
+    "doorVideoHint": "सब कुछ: आवाज़, बोर्ड, आरेख, सूत्र",
+    "doorTranscript": "केवल transcript",
+    "doorTranscriptHint": "वीडियो चरण छोड़ देता है",
+    "doorBoth": "transcript + बोर्ड फ़ोटो",
+    "doorBothHint": "वीडियो की ज़रूरत नहीं",
+    "chooseFile": "फ़ाइल चुनें",
+    "submit": "अपलोड करें और शुरू करें",
+    "working": "अपलोड हो रहा है…"
+  },
+  "classSheet": {
+    "title": "आपकी कक्षा",
+    "student": "छात्र",
+    "marks": "अंक",
+    "thinking": "सोच",
+    "communication": "संवाद",
+    "persona": "शिक्षण प्रोफ़ाइल",
+    "language": "भाषा",
+    "note": "शिक्षण प्रोफ़ाइल केवल आपको दिखती है। यह तय करती है कि नोट्स कैसे लिखे जाएँ, और छात्र को कभी नहीं दिखाई जाती।"
+  },
+  "profile": {
+    "title": "आपकी प्रोफ़ाइल",
+    "marks": "हाल के अंक",
+    "thinking": "सोचने का तरीका",
+    "communication": "संवाद",
+    "notAssessed": "अभी मूल्यांकन नहीं हुआ",
+    "takeTest": "छोटा टेस्ट दें",
+    "testDone": "सहेज लिया गया। अब से आपके नोट्स इसी के अनुसार बनेंगे।"
+  },
+  "common": {
+    "loading": "लोड हो रहा है…",
+    "error": "कुछ गड़बड़ हुई।",
+    "retry": "फिर कोशिश करें",
+    "back": "वापस",
+    "language": "भाषा"
+  }
+}

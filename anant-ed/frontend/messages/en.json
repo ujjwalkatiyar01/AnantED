@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "One lecture. Every language. Every line traceable."
+  },
+  "nav": {
+    "lectures": "Lectures",
+    "dashboard": "Dashboard",
+    "upload": "Upload",
+    "classSheet": "Class",
+    "profile": "Profile",
+    "signOut": "Sign out",
+    "theme": "Theme"
+  },
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "working": "Signing in…",
+    "failed": "That email and password don't match.",
+    "subtitle": "Sign in to your school account.",
+    "noAccount": "Accounts are created by your school. There is no public sign-up.",
+    "orSignIn": "or sign in",
+    "demoTeacher": "Demo teacher",
+    "demoStudent": "Demo student"
+  },
+  "lectures": {
+    "title": "Your lectures",
+    "empty": "No lectures yet",
+    "emptyBody": "When your teacher uploads a lecture, it appears here — usually within two minutes.",
+    "moments": "{count} moments",
+    "open": "Open",
+    "emptyTeacher": "No lectures yet",
+    "emptyBodyTeacher": "Upload a recording and the agents take it from there. Nothing to review afterwards."
+  },
+  "status": {
+    "UPLOADED": "Uploaded",
+    "PROCESSING": "Processing",
+    "READY": "Ready",
+    "PARTIAL": "Partly ready",
+    "FAILED": "Failed",
+    "liveAlready": "Students already have this",
+    "retry": "Retry failed stage",
+    "retrying": "Resuming…"
+  },
+  "tabs": {
+    "notes": "Notes",
+    "timeline": "Timeline",
+    "board": "Board",
+    "glossary": "Words",
+    "ask": "Ask"
+  },
+  "notes": {
+    "overview": "Overview",
+    "keyPoints": "Key points",
+    "glossary": "Words that changed meaning",
+    "recap": "Recap",
+    "simple": "Simple",
+    "detailed": "Detailed",
+    "notReady": "Notes are still being written for this language."
+  },
+  "glossary": {
+    "keptInEnglish": "kept in English",
+    "rejected": "Rejected",
+    "unresolved": "Left in the source language — the board didn't settle it.",
+    "whyTitle": "Why this meaning"
+  },
+  "formula": {
+    "verified": "Verified",
+    "withheld": "Needs review",
+    "withheldBody": "This didn't survive translation intact, so the original is shown instead."
+  },
+  "board": {
+    "degraded": "Degraded",
+    "degradedBody": "The vision model was unavailable, so this is an OCR-derived summary.",
+    "noBoard": "This lecture has no readable board."
+  },
+  "ask": {
+    "placeholder": "Ask anything from this lecture…",
+    "send": "Ask",
+    "thinking": "Looking through the lecture…",
+    "notCovered": "Not in this lecture",
+    "covers": "This lecture covers",
+    "evidence": "Evidence",
+    "rateLimited": "Slow down a moment — try again shortly.",
+    "chips": {
+      "notes": "Summarise this",
+      "formula": "Show the formulas",
+      "visual": "Explain the diagram",
+      "glossary": "Word meanings"
+    }
+  },
+  "upload": {
+    "title": "Upload a lecture",
+    "subtitle": "Upload the file. Everything after that is automatic — there is nothing to review or approve.",
+    "lectureTitle": "Lecture title",
+    "classCode": "Class",
+    "sourceLanguage": "Spoken language",
+    "targetLanguages": "Translate into",
+    "door": "What are you uploading?",
+    "doorVideo": "Lecture video",
+    "doorVideoHint": "Everything: speech, board, diagrams, formulas",
+    "doorTranscript": "Transcript only",
+    "doorTranscriptHint": "Skips video stages",
+    "doorBoth": "Transcript + board photos",
+    "doorBothHint": "No video needed",
+    "chooseFile": "Choose file",
+    "submit": "Upload and start",
+    "working": "Uploading…"
+  },
+  "classSheet": {
+    "title": "Your class",
+    "student": "Student",
+    "marks": "Marks",
+    "thinking": "Thinking",
+    "communication": "Communication",
+    "persona": "Teaching profile",
+    "language": "Language",
+    "note": "Teaching profiles are visible to you only. They shape how notes are written and are never shown to the student."
+  },
+  "profile": {
+    "title": "Your profile",
+    "marks": "Recent marks",
+    "thinking": "Thinking style",
+    "communication": "Communication",
+    "notAssessed": "Not assessed yet",
+    "takeTest": "Take the short test",
+    "testDone": "Saved. Your notes will adapt from now on."
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "retry": "Try again",
+    "back": "Back",
+    "language": "Language"
+  }
+}

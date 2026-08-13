@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "ひとつの講義を、すべての言語で。すべての行に出典を。"
+  },
+  "nav": {
+    "lectures": "講義",
+    "dashboard": "ダッシュボード",
+    "upload": "アップロード",
+    "classSheet": "クラス",
+    "profile": "プロフィール",
+    "signOut": "サインアウト",
+    "theme": "テーマ"
+  },
+  "login": {
+    "title": "サインイン",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "submit": "サインイン",
+    "working": "サインインしています…",
+    "failed": "メールアドレスとパスワードが一致しません。",
+    "subtitle": "学校のアカウントでサインインしてください。",
+    "noAccount": "アカウントは学校が作成します。一般登録はありません。",
+    "orSignIn": "またはメールでサインイン",
+    "demoTeacher": "デモ教員",
+    "demoStudent": "デモ学生"
+  },
+  "lectures": {
+    "title": "あなたの講義",
+    "empty": "講義はまだありません",
+    "emptyBody": "先生が講義をアップロードすると、ここに表示されます（通常2分以内）。",
+    "moments": "{count} 件のモーメント",
+    "open": "開く",
+    "emptyTeacher": "講義はまだありません",
+    "emptyBodyTeacher": "録画をアップロードすれば、あとは agents が処理します。確認作業は不要です。"
+  },
+  "status": {
+    "UPLOADED": "アップロード済み",
+    "PROCESSING": "処理中",
+    "READY": "準備完了",
+    "PARTIAL": "一部準備完了",
+    "FAILED": "失敗",
+    "liveAlready": "学生はすでに閲覧できます",
+    "retry": "失敗した段階を再実行",
+    "retrying": "再開しています…"
+  },
+  "tabs": {
+    "notes": "ノート",
+    "timeline": "タイムライン",
+    "board": "黒板",
+    "glossary": "用語",
+    "ask": "質問"
+  },
+  "notes": {
+    "overview": "概要",
+    "keyPoints": "要点",
+    "glossary": "意味が変わった語",
+    "recap": "まとめ",
+    "simple": "シンプル",
+    "detailed": "詳細",
+    "notReady": "この言語のノートはまだ作成中です。"
+  },
+  "glossary": {
+    "keptInEnglish": "英語のまま",
+    "rejected": "除外した訳",
+    "unresolved": "原語のまま残しました — 黒板からは判断できませんでした。",
+    "whyTitle": "この意味を選んだ理由"
+  },
+  "formula": {
+    "verified": "検証済み",
+    "withheld": "要確認",
+    "withheldBody": "翻訳後に一致しなかったため、原文を表示しています。"
+  },
+  "board": {
+    "degraded": "制限あり",
+    "degradedBody": "視覚モデルが利用できないため、OCR に基づく要約です。",
+    "noBoard": "この講義には読み取れる黒板がありません。"
+  },
+  "ask": {
+    "placeholder": "この講義について何でも質問してください…",
+    "send": "質問",
+    "thinking": "講義の中を探しています…",
+    "notCovered": "この講義には含まれていません",
+    "covers": "この講義が扱う内容",
+    "evidence": "根拠",
+    "rateLimited": "少し待ってください — 後ほどもう一度お試しください。",
+    "chips": {
+      "notes": "要約して",
+      "formula": "数式を表示",
+      "visual": "図を説明して",
+      "glossary": "用語の意味"
+    }
+  },
+  "upload": {
+    "title": "講義をアップロード",
+    "subtitle": "ファイルをアップロードするだけ。あとはすべて自動で、確認も承認も不要です。",
+    "lectureTitle": "講義のタイトル",
+    "classCode": "クラス",
+    "sourceLanguage": "話されている言語",
+    "targetLanguages": "翻訳先",
+    "door": "何をアップロードしますか？",
+    "doorVideo": "講義動画",
+    "doorVideoHint": "すべて：音声・黒板・図・数式",
+    "doorTranscript": "文字起こしのみ",
+    "doorTranscriptHint": "動画の工程を省略します",
+    "doorBoth": "文字起こし + 黒板の写真",
+    "doorBothHint": "動画は不要です",
+    "chooseFile": "ファイルを選択",
+    "submit": "アップロードして開始",
+    "working": "アップロード中…"
+  },
+  "classSheet": {
+    "title": "あなたのクラス",
+    "student": "学生",
+    "marks": "成績",
+    "thinking": "思考",
+    "communication": "コミュニケーション",
+    "persona": "指導プロファイル",
+    "language": "言語",
+    "note": "指導プロファイルは教員にのみ表示されます。ノートの書き方を決めるもので、学生には決して表示されません。"
+  },
+  "profile": {
+    "title": "あなたのプロフィール",
+    "marks": "最近の成績",
+    "thinking": "考え方",
+    "communication": "コミュニケーション",
+    "notAssessed": "未評価",
+    "takeTest": "短いテストを受ける",
+    "testDone": "保存しました。今後のノートはこれに合わせて作成されます。"
+  },
+  "common": {
+    "loading": "読み込み中…",
+    "error": "問題が発生しました。",
+    "retry": "再試行",
+    "back": "戻る",
+    "language": "言語"
+  }
+}

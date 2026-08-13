@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "Una clase. Todos los idiomas. Cada línea con su fuente."
+  },
+  "nav": {
+    "lectures": "Clases",
+    "dashboard": "Panel",
+    "upload": "Subir",
+    "classSheet": "Clase",
+    "profile": "Perfil",
+    "signOut": "Cerrar sesión",
+    "theme": "Tema"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "email": "Correo",
+    "password": "Contraseña",
+    "submit": "Entrar",
+    "working": "Entrando…",
+    "failed": "El correo y la contraseña no coinciden.",
+    "subtitle": "Entra con la cuenta de tu centro.",
+    "noAccount": "Las cuentas las crea tu centro. No hay registro público.",
+    "orSignIn": "o entra con correo",
+    "demoTeacher": "Docente demo",
+    "demoStudent": "Alumno demo"
+  },
+  "lectures": {
+    "title": "Tus clases",
+    "empty": "Aún no hay clases",
+    "emptyBody": "Cuando tu profesor suba una clase, aparecerá aquí — normalmente en dos minutos.",
+    "moments": "{count} momentos",
+    "open": "Abrir",
+    "emptyTeacher": "Aún no hay clases",
+    "emptyBodyTeacher": "Sube una grabación y los agents se encargan del resto. Después no hay nada que revisar."
+  },
+  "status": {
+    "UPLOADED": "Subida",
+    "PROCESSING": "Procesando",
+    "READY": "Lista",
+    "PARTIAL": "Parcialmente lista",
+    "FAILED": "Falló",
+    "liveAlready": "Los alumnos ya la tienen",
+    "retry": "Reintentar la etapa fallida",
+    "retrying": "Reanudando…"
+  },
+  "tabs": {
+    "notes": "Apuntes",
+    "timeline": "Cronología",
+    "board": "Pizarra",
+    "glossary": "Términos",
+    "ask": "Preguntar"
+  },
+  "notes": {
+    "overview": "Resumen",
+    "keyPoints": "Puntos clave",
+    "glossary": "Palabras que cambiaron de sentido",
+    "recap": "Repaso",
+    "simple": "Sencillo",
+    "detailed": "Detallado",
+    "notReady": "Los apuntes en este idioma aún se están redactando."
+  },
+  "glossary": {
+    "keptInEnglish": "se mantiene en inglés",
+    "rejected": "Descartado",
+    "unresolved": "Se dejó en el idioma original — la pizarra no lo resolvió.",
+    "whyTitle": "Por qué este sentido"
+  },
+  "formula": {
+    "verified": "Verificada",
+    "withheld": "Requiere revisión",
+    "withheldBody": "No se mantuvo intacta al traducir, así que se muestra el original."
+  },
+  "board": {
+    "degraded": "Degradado",
+    "degradedBody": "El modelo de visión no estaba disponible; este resumen procede del OCR.",
+    "noBoard": "Esta clase no tiene pizarra legible."
+  },
+  "ask": {
+    "placeholder": "Pregunta lo que quieras sobre esta clase…",
+    "send": "Preguntar",
+    "thinking": "Buscando en la clase…",
+    "notCovered": "No está en esta clase",
+    "covers": "Esta clase cubre",
+    "evidence": "Evidencia",
+    "rateLimited": "Espera un momento — inténtalo en breve.",
+    "chips": {
+      "notes": "Resúmelo",
+      "formula": "Muestra las fórmulas",
+      "visual": "Explica el diagrama",
+      "glossary": "Significado de términos"
+    }
+  },
+  "upload": {
+    "title": "Subir una clase",
+    "subtitle": "Sube el archivo. Todo lo demás es automático: no hay nada que revisar ni aprobar.",
+    "lectureTitle": "Título de la clase",
+    "classCode": "Clase",
+    "sourceLanguage": "Idioma hablado",
+    "targetLanguages": "Traducir a",
+    "door": "¿Qué vas a subir?",
+    "doorVideo": "Vídeo de la clase",
+    "doorVideoHint": "Todo: voz, pizarra, diagramas, fórmulas",
+    "doorTranscript": "Solo transcripción",
+    "doorTranscriptHint": "Omite las etapas de vídeo",
+    "doorBoth": "Transcripción + fotos de pizarra",
+    "doorBothHint": "No hace falta vídeo",
+    "chooseFile": "Elegir archivo",
+    "submit": "Subir y empezar",
+    "working": "Subiendo…"
+  },
+  "classSheet": {
+    "title": "Tu clase",
+    "student": "Alumno",
+    "marks": "Notas",
+    "thinking": "Razonamiento",
+    "communication": "Comunicación",
+    "persona": "Perfil docente",
+    "language": "Idioma",
+    "note": "El perfil docente solo lo ves tú. Determina cómo se redactan los apuntes y nunca se muestra al alumno."
+  },
+  "profile": {
+    "title": "Tu perfil",
+    "marks": "Notas recientes",
+    "thinking": "Forma de razonar",
+    "communication": "Comunicación",
+    "notAssessed": "Sin evaluar",
+    "takeTest": "Hacer el test breve",
+    "testDone": "Guardado. A partir de ahora tus apuntes se adaptarán."
+  },
+  "common": {
+    "loading": "Cargando…",
+    "error": "Algo ha ido mal.",
+    "retry": "Reintentar",
+    "back": "Atrás",
+    "language": "Idioma"
+  }
+}

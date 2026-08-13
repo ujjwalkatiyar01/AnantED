@@ -1,0 +1,39 @@
+# AnantED backend — core runtime. Python 3.11.
+# Zero secrets in this file; keys live only in .env (gitignored).
+# Install:  pip install -r requirements.txt
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20        # multipart uploads (POST /lectures)
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0          # EmailStr in auth schemas
+
+SQLAlchemy==2.0.36
+alembic==1.14.0
+asyncpg==0.30.0                 # async Postgres driver (runtime)
+psycopg[binary]==3.2.3          # sync Postgres driver (alembic migrations)
+pgvector==0.3.6                 # vector(384) column type + cosine ops
+aiosqlite==0.20.0               # SQLite driver so tests need no database server
+
+PyJWT==2.10.1                   # HS256 tokens; passwords use stdlib scrypt
+PyYAML==6.0.2                   # curated sense lexicon
+langgraph==0.2.60               # graph wiring; quarantined to app/graph/
+
+# ── optional: MODEL_PROVIDER=gemini (the one API key) ──────────────────────
+# google-genai==1.2.0
+
+# ── optional: MODEL_PROVIDER=local (no keys, ~4 GB of downloads) ───────────
+# Run scripts/download_models.py on day one, never on venue wifi.
+# faster-whisper==1.1.0
+# easyocr==1.7.2                # EasyOCR, not PaddleOCR — Apple Silicon
+# transformers==4.47.1
+# torch==2.5.1
+# sentencepiece==0.2.0
+# sentence-transformers==3.3.1
+# pix2tex==0.1.4
+
+# ── dev / tests ────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.25.2
+httpx==0.28.1

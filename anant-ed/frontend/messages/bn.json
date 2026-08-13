@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "একটি lecture. সব ভাষায়. প্রতিটি লাইনের উৎস।"
+  },
+  "nav": {
+    "lectures": "Lectures",
+    "dashboard": "ড্যাশবোর্ড",
+    "upload": "আপলোড",
+    "classSheet": "ক্লাস",
+    "profile": "প্রোফাইল",
+    "signOut": "সাইন আউট",
+    "theme": "থিম"
+  },
+  "login": {
+    "title": "সাইন ইন করুন",
+    "email": "ইমেল",
+    "password": "পাসওয়ার্ড",
+    "submit": "সাইন ইন",
+    "working": "সাইন ইন হচ্ছে…",
+    "failed": "ইমেল ও পাসওয়ার্ড মিলছে না।",
+    "subtitle": "আপনার স্কুল অ্যাকাউন্টে সাইন ইন করুন।",
+    "noAccount": "অ্যাকাউন্ট আপনার স্কুল তৈরি করে। কোনো পাবলিক সাইন-আপ নেই।",
+    "orSignIn": "অথবা সাইন ইন",
+    "demoTeacher": "ডেমো শিক্ষক",
+    "demoStudent": "ডেমো শিক্ষার্থী"
+  },
+  "lectures": {
+    "title": "আপনার lectures",
+    "empty": "এখনো কোনো lecture নেই",
+    "emptyBody": "শিক্ষক lecture আপলোড করলে সেটি এখানে দেখা যাবে — সাধারণত দুই মিনিটের মধ্যে।",
+    "moments": "{count} moments",
+    "open": "খুলুন",
+    "emptyTeacher": "এখনো কোনো lecture নেই",
+    "emptyBodyTeacher": "রেকর্ডিং আপলোড করুন, বাকিটা agents করবে। পরে পর্যালোচনার দরকার নেই।"
+  },
+  "status": {
+    "UPLOADED": "আপলোড হয়েছে",
+    "PROCESSING": "প্রসেস হচ্ছে",
+    "READY": "প্রস্তুত",
+    "PARTIAL": "আংশিক প্রস্তুত",
+    "FAILED": "ব্যর্থ",
+    "liveAlready": "শিক্ষার্থীরা ইতিমধ্যে পেয়েছে",
+    "retry": "ব্যর্থ ধাপ আবার চালান",
+    "retrying": "আবার শুরু হচ্ছে…"
+  },
+  "tabs": {
+    "notes": "নোট",
+    "timeline": "সময়রেখা",
+    "board": "বোর্ড",
+    "glossary": "শব্দ",
+    "ask": "জিজ্ঞাসা"
+  },
+  "notes": {
+    "overview": "সারসংক্ষেপ",
+    "keyPoints": "মূল পয়েন্ট",
+    "glossary": "যেসব শব্দের অর্থ বদলেছে",
+    "recap": "পুনরালোচনা",
+    "simple": "সহজ",
+    "detailed": "বিস্তারিত",
+    "notReady": "এই ভাষার নোট এখনো লেখা হচ্ছে।"
+  },
+  "glossary": {
+    "keptInEnglish": "English-এ রাখা হয়েছে",
+    "rejected": "বাতিল",
+    "unresolved": "উৎস ভাষায় রাখা হয়েছে — বোর্ড থেকে নিশ্চিত হয়নি।",
+    "whyTitle": "কেন এই অর্থ"
+  },
+  "formula": {
+    "verified": "যাচাই করা",
+    "withheld": "পর্যালোচনা দরকার",
+    "withheldBody": "অনুবাদে এটি অক্ষত থাকেনি, তাই মূলটি দেখানো হয়েছে।"
+  },
+  "board": {
+    "degraded": "সীমিত",
+    "degradedBody": "vision model পাওয়া যায়নি, তাই এটি OCR-ভিত্তিক সারাংশ।",
+    "noBoard": "এই lecture-এ পাঠযোগ্য বোর্ড নেই।"
+  },
+  "ask": {
+    "placeholder": "এই lecture থেকে যা খুশি জিজ্ঞাসা করুন…",
+    "send": "জিজ্ঞাসা",
+    "thinking": "lecture-এ খোঁজা হচ্ছে…",
+    "notCovered": "এই lecture-এ নেই",
+    "covers": "এই lecture যা কভার করে",
+    "evidence": "প্রমাণ",
+    "rateLimited": "একটু অপেক্ষা করুন — কিছুক্ষণ পরে আবার চেষ্টা করুন।",
+    "chips": {
+      "notes": "সারাংশ দিন",
+      "formula": "সূত্র দেখান",
+      "visual": "চিত্র বোঝান",
+      "glossary": "শব্দের মানে"
+    }
+  },
+  "upload": {
+    "title": "lecture আপলোড করুন",
+    "subtitle": "ফাইল আপলোড করুন। এরপর সবকিছু স্বয়ংক্রিয় — পর্যালোচনা বা অনুমোদনের দরকার নেই।",
+    "lectureTitle": "lecture-এর শিরোনাম",
+    "classCode": "ক্লাস",
+    "sourceLanguage": "কথিত ভাষা",
+    "targetLanguages": "যেসব ভাষায় অনুবাদ",
+    "door": "আপনি কী আপলোড করছেন?",
+    "doorVideo": "lecture ভিডিও",
+    "doorVideoHint": "সবকিছু: কথা, বোর্ড, চিত্র, সূত্র",
+    "doorTranscript": "শুধু transcript",
+    "doorTranscriptHint": "ভিডিও ধাপ বাদ দেয়",
+    "doorBoth": "transcript + বোর্ডের ছবি",
+    "doorBothHint": "ভিডিও লাগবে না",
+    "chooseFile": "ফাইল বাছুন",
+    "submit": "আপলোড করে শুরু করুন",
+    "working": "আপলোড হচ্ছে…"
+  },
+  "classSheet": {
+    "title": "আপনার ক্লাস",
+    "student": "শিক্ষার্থী",
+    "marks": "নম্বর",
+    "thinking": "চিন্তন",
+    "communication": "যোগাযোগ",
+    "persona": "শিক্ষণ প্রোফাইল",
+    "language": "ভাষা",
+    "note": "শিক্ষণ প্রোফাইল কেবল আপনি দেখতে পান। এটি নোট লেখার ধরন ঠিক করে এবং শিক্ষার্থীকে কখনো দেখানো হয় না।"
+  },
+  "profile": {
+    "title": "আপনার প্রোফাইল",
+    "marks": "সাম্প্রতিক নম্বর",
+    "thinking": "চিন্তার ধরন",
+    "communication": "যোগাযোগ",
+    "notAssessed": "এখনো মূল্যায়ন হয়নি",
+    "takeTest": "ছোট পরীক্ষা দিন",
+    "testDone": "সংরক্ষিত। এখন থেকে আপনার নোট এভাবেই তৈরি হবে।"
+  },
+  "common": {
+    "loading": "লোড হচ্ছে…",
+    "error": "কিছু একটা ভুল হয়েছে।",
+    "retry": "আবার চেষ্টা করুন",
+    "back": "পেছনে",
+    "language": "ভাষা"
+  }
+}

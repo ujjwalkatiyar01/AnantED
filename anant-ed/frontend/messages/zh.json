@@ -1,0 +1,138 @@
+{
+  "app": {
+    "name": "AnantED",
+    "tagline": "一堂课，所有语言，每一行都可溯源。"
+  },
+  "nav": {
+    "lectures": "课程",
+    "dashboard": "仪表板",
+    "upload": "上传",
+    "classSheet": "班级",
+    "profile": "个人资料",
+    "signOut": "退出登录",
+    "theme": "主题"
+  },
+  "login": {
+    "title": "登录",
+    "email": "邮箱",
+    "password": "密码",
+    "submit": "登录",
+    "working": "正在登录…",
+    "failed": "邮箱和密码不匹配。",
+    "subtitle": "登录你的学校账户。",
+    "noAccount": "账户由学校创建，没有公开注册。",
+    "orSignIn": "或使用邮箱登录",
+    "demoTeacher": "演示教师",
+    "demoStudent": "演示学生"
+  },
+  "lectures": {
+    "title": "你的课程",
+    "empty": "还没有课程",
+    "emptyBody": "老师上传课程后会显示在这里——通常两分钟内。",
+    "moments": "{count} 个片段",
+    "open": "打开",
+    "emptyTeacher": "还没有课程",
+    "emptyBodyTeacher": "上传录像，其余交给 agents。之后无需审核。"
+  },
+  "status": {
+    "UPLOADED": "已上传",
+    "PROCESSING": "处理中",
+    "READY": "已就绪",
+    "PARTIAL": "部分就绪",
+    "FAILED": "失败",
+    "liveAlready": "学生已经可以看到",
+    "retry": "重试失败的阶段",
+    "retrying": "正在恢复…"
+  },
+  "tabs": {
+    "notes": "笔记",
+    "timeline": "时间线",
+    "board": "黑板",
+    "glossary": "词语",
+    "ask": "提问"
+  },
+  "notes": {
+    "overview": "概览",
+    "keyPoints": "要点",
+    "glossary": "含义发生变化的词",
+    "recap": "回顾",
+    "simple": "简明",
+    "detailed": "详细",
+    "notReady": "该语言的笔记仍在生成中。"
+  },
+  "glossary": {
+    "keptInEnglish": "保留英文",
+    "rejected": "已排除",
+    "unresolved": "保留原文——黑板未能确定其含义。",
+    "whyTitle": "为什么是这个含义"
+  },
+  "formula": {
+    "verified": "已验证",
+    "withheld": "需要复核",
+    "withheldBody": "翻译后未能保持一致，因此显示原文。"
+  },
+  "board": {
+    "degraded": "降级",
+    "degradedBody": "视觉模型不可用，这是基于 OCR 的摘要。",
+    "noBoard": "本课程没有可识别的黑板内容。"
+  },
+  "ask": {
+    "placeholder": "就本课程提出任何问题…",
+    "send": "提问",
+    "thinking": "正在课程中查找…",
+    "notCovered": "本课程未涉及",
+    "covers": "本课程涵盖",
+    "evidence": "依据",
+    "rateLimited": "稍等片刻——请过一会儿再试。",
+    "chips": {
+      "notes": "做个总结",
+      "formula": "显示公式",
+      "visual": "解释这张图",
+      "glossary": "词语含义"
+    }
+  },
+  "upload": {
+    "title": "上传课程",
+    "subtitle": "上传文件，之后全部自动完成——无需审核或批准。",
+    "lectureTitle": "课程标题",
+    "classCode": "班级",
+    "sourceLanguage": "授课语言",
+    "targetLanguages": "翻译为",
+    "door": "你要上传什么？",
+    "doorVideo": "课程视频",
+    "doorVideoHint": "全部内容：语音、黑板、图表、公式",
+    "doorTranscript": "仅文字稿",
+    "doorTranscriptHint": "跳过视频阶段",
+    "doorBoth": "文字稿 + 黑板照片",
+    "doorBothHint": "无需视频",
+    "chooseFile": "选择文件",
+    "submit": "上传并开始",
+    "working": "上传中…"
+  },
+  "classSheet": {
+    "title": "你的班级",
+    "student": "学生",
+    "marks": "成绩",
+    "thinking": "思维",
+    "communication": "表达",
+    "persona": "教学画像",
+    "language": "语言",
+    "note": "教学画像仅你可见。它决定笔记的写法，绝不会展示给学生。"
+  },
+  "profile": {
+    "title": "你的资料",
+    "marks": "近期成绩",
+    "thinking": "思维方式",
+    "communication": "表达",
+    "notAssessed": "尚未评估",
+    "takeTest": "做个小测试",
+    "testDone": "已保存。今后你的笔记会据此调整。"
+  },
+  "common": {
+    "loading": "加载中…",
+    "error": "出了点问题。",
+    "retry": "重试",
+    "back": "返回",
+    "language": "语言"
+  }
+}

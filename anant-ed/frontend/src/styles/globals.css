@@ -1,0 +1,338 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ───────────────────────────────────────────────────────────────────────────
+   AnantED design tokens — "Verified Trust"
+
+   Colour carries meaning here, and only meaning:
+     indigo  → interactive, and the sense-resolved term (the differentiator)
+     green   → machine-verified content. Nothing else may use it.
+     amber   → degraded / needs review. Honest, not alarming.
+     red     → grounded refusal. Never used for form validation, so a student
+               never confuses "bad input" with "the lecture doesn't cover this".
+
+   Base neutrals are warm on purpose: four scripts sit side by side
+   (Latin / Devanagari / Bengali / Arabic) and cold grey reads clinical.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  --ink: #15141a;
+  --ink-2: #5b5866;
+  --ink-3: #8e8b99;
+  --line: rgba(23, 20, 40, 0.09);
+  --line-strong: rgba(23, 20, 40, 0.16);
+
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-soft: rgba(255, 255, 255, 0.55);
+
+  --primary: #4f46e5;
+  --primary-deep: #3730a3;
+  --primary-soft: rgba(79, 70, 229, 0.1);
+  --primary-hover: rgba(79, 70, 229, 0.2);
+  --on-primary: #ffffff;
+
+  --ok: #0f7a46;
+  --ok-soft: rgba(15, 122, 70, 0.12);
+  --warn: #b45309;
+  --warn-soft: rgba(180, 83, 9, 0.13);
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.12);
+
+  --canvas:
+    radial-gradient(1100px 420px at 8% -10%, #e8e6ff 0%, transparent 60%),
+    radial-gradient(900px 400px at 105% 8%, #ffe9dc 0%, transparent 55%),
+    linear-gradient(160deg, #fbfaff 0%, #f5f3fb 48%, #fdf7f3 100%);
+
+  /* Opaque surfaces. The glass tokens above are translucent by design, which
+     is wrong behind an image or a modal — these are the solid equivalents,
+     and they are what the shadcn `background` / `card` names map onto. */
+  --surface: #fbfaff;
+  --surface-card: #ffffff;
+  --on-danger: #ffffff;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+}
+
+[data-theme='dark'] {
+  --ink: #f2f0f7;
+  --ink-2: #a29fb0;
+  --ink-3: #726f80;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.18);
+
+  --glass: rgba(38, 35, 52, 0.72);
+  --glass-soft: rgba(38, 35, 52, 0.5);
+
+  --primary: #a5b0fa;
+  --primary-deep: #c7cefc;
+  --primary-soft: rgba(165, 176, 250, 0.14);
+  --primary-hover: rgba(165, 176, 250, 0.26);
+  --on-primary: #15141a;
+
+  --ok: #4ade94;
+  --ok-soft: rgba(74, 222, 148, 0.14);
+  --warn: #f5b155;
+  --warn-soft: rgba(245, 177, 85, 0.14);
+  --danger: #f0897e;
+  --danger-soft: rgba(240, 137, 126, 0.14);
+
+  --canvas:
+    radial-gradient(1100px 420px at 8% -10%, #2a2557 0%, transparent 60%),
+    radial-gradient(900px 400px at 105% 8%, #3a2438 0%, transparent 55%),
+    linear-gradient(160deg, #141320 0%, #17151f 50%, #1b1620 100%);
+
+  --surface: #17151f;
+  --surface-card: #201f26;
+  --on-danger: #15141a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ink: #f2f0f7;
+    --ink-2: #a29fb0;
+    --ink-3: #726f80;
+    --line: rgba(255, 255, 255, 0.1);
+    --line-strong: rgba(255, 255, 255, 0.18);
+    --glass: rgba(38, 35, 52, 0.72);
+    --glass-soft: rgba(38, 35, 52, 0.5);
+    --primary: #a5b0fa;
+    --primary-deep: #c7cefc;
+    --primary-soft: rgba(165, 176, 250, 0.14);
+    --primary-hover: rgba(165, 176, 250, 0.26);
+    --on-primary: #15141a;
+    --ok: #4ade94;
+    --ok-soft: rgba(74, 222, 148, 0.14);
+    --warn: #f5b155;
+    --warn-soft: rgba(245, 177, 85, 0.14);
+    --danger: #f0897e;
+    --danger-soft: rgba(240, 137, 126, 0.14);
+    --canvas:
+      radial-gradient(1100px 420px at 8% -10%, #2a2557 0%, transparent 60%),
+      radial-gradient(900px 400px at 105% 8%, #3a2438 0%, transparent 55%),
+      linear-gradient(160deg, #141320 0%, #17151f 50%, #1b1620 100%);
+    --surface: #17151f;
+    --surface-card: #201f26;
+    --on-danger: #15141a;
+  }
+}
+
+/* ─── base ────────────────────────────────────────────────────────────────── */
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--canvas);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-ui), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Bundled Noto faces — never a CDN (risk R16: tofu on the projector).
+   Files live in public/fonts/; run scripts/fetch_fonts.sh to refresh them.
+
+   CJK is deliberately absent. A complete Chinese, Japanese or Korean webfont
+   is 5-16 MB each — larger than this entire application — so zh/ja/ko fall
+   through to the system CJK fonts every current OS ships. That is a stated
+   tradeoff: it is the one place where a machine without CJK fonts installed
+   would show boxes. */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('/fonts/NotoSansDevanagari.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+A830-A839, U+A8E0-A8FF;
+}
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('/fonts/NotoSansBengali.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Telugu';
+  src: url('/fonts/NotoSansTelugu.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0C00-U+0C7F, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Gujarati';
+  src: url('/fonts/NotoSansGujarati.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0A80-U+0AFF, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Gurmukhi';
+  src: url('/fonts/NotoSansGurmukhi.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0A00-U+0A7F, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Tamil';
+  src: url('/fonts/NotoSansTamil.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0B80-U+0BFF, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  src: url('/fonts/NotoNaskhArabic.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* Hindi and Marathi share Devanagari. */
+:lang(hi),
+:lang(mr) { font-family: 'Noto Sans Devanagari', var(--font-ui), sans-serif; }
+:lang(bn) { font-family: 'Noto Sans Bengali', var(--font-ui), sans-serif; }
+:lang(gu) { font-family: 'Noto Sans Gujarati', var(--font-ui), sans-serif; }
+:lang(te) { font-family: 'Noto Sans Telugu', var(--font-ui), sans-serif; }
+:lang(ta) { font-family: 'Noto Sans Tamil', var(--font-ui), sans-serif; }
+:lang(pa) { font-family: 'Noto Sans Gurmukhi', var(--font-ui), sans-serif; }
+:lang(ar) { font-family: 'Noto Naskh Arabic', var(--font-ui), sans-serif; line-height: 1.9; }
+
+/* CJK: system stacks, per the note above. Each list names that platform's
+   own face first so the correct regional glyph forms are used — Chinese and
+   Japanese render some shared characters differently. */
+:lang(zh) { font-family: var(--font-ui), 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; }
+:lang(ja) { font-family: var(--font-ui), 'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif; }
+:lang(ko) { font-family: var(--font-ui), 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
+
+/* A formula has no language: KaTeX stays LTR even inside an RTL container. */
+[dir='rtl'] .katex,
+[dir='rtl'] .vd-formula {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+::selection {
+  background: var(--primary-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ─── component layer ─────────────────────────────────────────────────────── */
+
+@layer components {
+  .vd-glass {
+    background: var(--glass);
+    border: 0.5px solid var(--line);
+    border-radius: var(--radius);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .vd-card {
+    @apply vd-glass p-4 sm:p-5;
+    transition:
+      transform 0.28s cubic-bezier(0.2, 0.7, 0.3, 1),
+      border-color 0.28s ease;
+  }
+  .vd-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary);
+  }
+
+  .vd-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-medium;
+    animation: vd-pop 0.4s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+  }
+
+  .vd-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium;
+    border: 0.5px solid var(--line-strong);
+    background: var(--glass-soft);
+    color: var(--ink);
+    transition:
+      background 0.2s ease,
+      transform 0.15s ease;
+  }
+  .vd-btn:hover:not(:disabled) {
+    background: var(--glass);
+    transform: translateY(-1px);
+  }
+  .vd-btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+  .vd-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .vd-btn-primary {
+    background: var(--primary);
+    color: var(--on-primary);
+    border-color: transparent;
+  }
+  .vd-btn-primary:hover:not(:disabled) {
+    background: var(--primary);
+    filter: brightness(1.08);
+  }
+
+  .vd-input {
+    @apply w-full rounded-xl px-3.5 py-2.5 text-sm;
+    background: var(--glass-soft);
+    border: 0.5px solid var(--line-strong);
+    color: var(--ink);
+    transition: border-color 0.2s ease;
+  }
+  .vd-input::placeholder {
+    color: var(--ink-3);
+  }
+  .vd-input:focus {
+    border-color: var(--primary);
+    outline: none;
+  }
+}
+
+@keyframes vd-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes vd-pop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes vd-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
